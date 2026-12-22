@@ -89,21 +89,21 @@ To reduce repetition, some data are in abbreviated form. Some terms may not repr
 
 # Recent Time Series Works Grouped by Task
 
-- <a href = "#Multivariat-Time-Series-Forecasting">Multivariat Time Series Forecasting</a>
-- <a href = "#Multivariat-Probabilistic-Time-Series-Forecasting">Multivariat Probabilistic Time Series Forecasting</a>
-- <a href = "#Time-Series-Imputation">Time Series Imputation</a>
-- <a href = "#Time-Series-Anomaly-Detection">Time Series Anomaly Detection</a>
-- <a href = "#Demand-Prediction">Demand Prediction</a>
-- <a href = "#Time-Series-Generation">Time Series Generation</a>
-- <a href = "#Travel-Time-Estimation">Travel Time Estimation</a>
-- <a href = "#Traffic-Location-Prediction">Traffic Location Prediction</a>
-- <a href = "#Event-Prediction">Event Prediction</a>
-- <a href = "#Stock-Prediction">Stock Prediction</a>
-- <a href = "#Other-Forecasting">Other Forecasting</a>
+- [Multivariat Time Series Forecasting](#multivariat-time-series-forecasting)
+- [Multivariat Probabilistic Time Series Forecasting](#multivariat-probabilistic-time-series-forecasting)
+- [Time Series Imputation](#time-series-imputation)
+- [Time Series Anomaly Detection](#time-series-anomaly-detection)
+- [Demand Prediction](https://github.com/lixus7/Time-Series-Works-Conferences/blob/main/README.md#demand-prediction)
+- [Time Series Generation](https://github.com/lixus7/Time-Series-Works-Conferences/blob/main/README.md#time-series-generation)
+- [Travel Time Estimation](https://github.com/lixus7/Time-Series-Works-Conferences/blob/main/README.md#travel-time-estimation)
+- [Traffic Location Prediction](https://github.com/lixus7/Time-Series-Works-Conferences/blob/main/README.md#traffic-location-prediction)
+- [Event Prediction](https://github.com/lixus7/Time-Series-Works-Conferences/blob/main/README.md#event-prediction)
+- [Stock Prediction](https://github.com/lixus7/Time-Series-Works-Conferences/blob/main/README.md#stock-prediction)
+- [Other Forecasting](https://github.com/lixus7/Time-Series-Works-Conferences/blob/main/README.md#other-forecasting)
 
   
 
-# [Multivariat Time Series Forecasting](#content)
+# [Multivariat Time Series Forecasting](#recent-time-series-works-grouped-by-task)
 |   Venue    |    Code    | Paper   |   Model  |  Task  |    Data |
 | - | :-: | :-: | :-: | :-: | :-: |
 |   <img width=30/> |   | <img width=80/>  | <img width=10/>  | <img width=10>  | <img width=10/> |
@@ -1027,7 +1027,7 @@ To reduce repetition, some data are in abbreviated form. Some terms may not repr
 
 
 
-# [Multivariat Probabilistic Time Series Forecasting](#content)
+# [Multivariat Probabilistic Time Series Forecasting](#recent-time-series-works-grouped-by-task)
 |   Venue    |    Code    | Paper   |   Model  |  Task  |    Data |
 | - | :-: | :-: | :-: | :-: | :-: |
 |   <img width=300/> |   |   | <img width=220/>  | Paper Nums:40+ | <img width=150/> |
@@ -1144,7 +1144,7 @@ To reduce repetition, some data are in abbreviated form. Some terms may not repr
 
 
 
-# [Time Series Imputation](#content)
+# [Time Series Imputation](#recent-time-series-works-grouped-by-task)
 |   Venue    |    Code    | Paper   |   Model  |  Task  |    Data |
 | - | :-: | :-: | :-: | :-: | :-: |
 |   <img width=300/> |   |   | <img width=220/>  | Paper Nums: 30+  | <img width=150/> |
@@ -1209,7 +1209,7 @@ To reduce repetition, some data are in abbreviated form. Some terms may not repr
 | ICLR<br>2019 | [Keras](https://github.com/mlds-lab/interp-net) <br>![Stars](https://img.shields.io/github/stars/mlds-lab/interp-net?color=critical&style=social) <br>![Forks](https://img.shields.io/github/forks/mlds-lab/interp-net?color=critical&style=social) | [Interpolation-Prediction Networks for Irregularly Sampled Time Series](https://openreview.net/forum?id=r1efr3C9Ym) |   Inter-net   | Imputation  |  MIMIC-III  <br>  UWaveGesture
 | IJCAI<br>2019 | [TF](https://github.com/Luoyonghong/E2EGAN) <br>![Stars](https://img.shields.io/github/stars/Luoyonghong/E2EGAN?color=critical&style=social) <br>![Forks](https://img.shields.io/github/forks/Luoyonghong/E2EGAN?color=critical&style=social) | [E2gan: End-to-end generative adversarial network for multivariate time series imputation](https://www.ijcai.org/Proceedings/2019/0429.pdf) |  E2gan   | Imputation  | PhysioNet  <br>  KDD2018
 | WWW<br>2019 | [Code](https://github.com/tomstream/STI) <br>![Stars](https://img.shields.io/github/stars/tomstream/STI?color=critical&style=social) <br>![Forks](https://img.shields.io/github/forks/tomstream/STI?color=critical&style=social) | [How Do Your Neighbors Disclose Your Information: Social-Aware Time Series Imputation](https://doi.org/10.1145/3308558.3313714) |  STI   | Imputation  | EC  <br>  RV
-# [Time Series Anomaly Detection](#content)
+# [Time Series Anomaly Detection](#recent-time-series-works-grouped-by-task)
 |   Venue    |    Code    | Paper   |   Model  |  Task  |    Data |
 | - | :-: | :-: | :-: | :-: | :-: |
 |  <img width=320/> |     |     |      | Paper Nums: 30+  | <img width=90/> |
@@ -1376,7 +1376,7 @@ To reduce repetition, some data are in abbreviated form. Some terms may not repr
 
 
 
-# [Demand Prediction](#content)
+# [Demand Prediction](#recent-time-series-works-grouped-by-task)
 |   Venue    |    Code    | Paper   |   Model  |  Task  |    Data |
 | - | :-:| :-: | :-: | :-: | :-: |
 |   <img width=300/> |   |   | <img width=220/>  | Paper Nums: 30+ | <img width=150/> |
@@ -1432,7 +1432,7 @@ To reduce repetition, some data are in abbreviated form. Some terms may not repr
 <!-- | Traffic Demand  |  Electricity <br> Traffic <br>  NYCTaxi  <br>  Uber   |    framework    | [Multi-Horizon Time Series Forecasting with Temporal Attention Learning](https://doi.org/10.1145/3292500.3330662) | [Code](https://github.com/underdoc-wang/ST-MGCN)  <br>![Stars](https://img.shields.io/github/stars/underdoc-wang/ST-MGCN?color=critical&style=social) <br>![Forks](https://img.shields.io/github/forks/underdoc-wang/ST-MGCN?color=critical&style=social) | KDD<br>2019 
 -->
 
-# [Time Series Generation](#content)
+# [Time Series Generation](#recent-time-series-works-grouped-by-task)
 |   Venue    |    Code    | Paper   |   Model  |  Task  |    Data |
 | - | :-: | :-: | :-: | :-: | :-: |
 |  <img width=320/> |     |     |      | Paper Nums: 6  | <img width=90/> |
@@ -1489,7 +1489,7 @@ To reduce repetition, some data are in abbreviated form. Some terms may not repr
 
 
 
-# [Travel Time Estimation](#content)
+# [Travel Time Estimation](#recent-time-series-works-grouped-by-task)
 |   Venue    |    Code    | Paper   |   Model  |  Task  |    Data |
 | - | :-: | :-: | :-: | :-: | :-: |
 |   <img width=300/> |   |   | <img width=220/>  | Paper Nums:20+ | <img width=150/> |
@@ -1532,7 +1532,7 @@ To reduce repetition, some data are in abbreviated form. Some terms may not repr
 
 
 
-# [Traffic Location Prediction](#content)
+# [Traffic Location Prediction](#recent-time-series-works-grouped-by-task)
 |   Venue    |    Code    | Paper   |   Model  |  Task  |    Data |
 | - |:-: | :-: | :-: | :-: | :-: |
 |   <img width=310/> |   |   | <img width=220/>  | Paper Nums:20 | <img width=150/> |
@@ -1581,7 +1581,7 @@ To reduce repetition, some data are in abbreviated form. Some terms may not repr
 
 
 
-# [Event Prediction](#content)
+# [Event Prediction](#recent-time-series-works-grouped-by-task)
 |   Venue    |    Code    | Paper   |   Model  |  Task  |    Data |
 | - | :-: | :-: | :-: | :-: | :-: |
 |   <img width=300/> |   |   | <img width=220/>  | Paper Nums:21 | <img width=150/> |
@@ -1647,7 +1647,7 @@ To reduce repetition, some data are in abbreviated form. Some terms may not repr
 
 
 
-# [Stock Prediction](#content)
+# [Stock Prediction](#recent-time-series-works-grouped-by-task)
 |   Venue    |    Code    | Paper   |   Model  |  Task  |    Data |
 | - | :-: | :-: | :-: | :-: | :-: |
 |   <img width=300/> |   |   | <img width=220/>  | Paper Nums:109 | <img width=150/> |
@@ -1771,7 +1771,7 @@ To reduce repetition, some data are in abbreviated form. Some terms may not repr
 | COLING<br>2016 | None | [Knowledge-Driven Event Embedding for Stock Prediction](https://aclanthology.org/C16-1201) |         KGEB-CNN   | Stock Movement <br> Prediction | Reuters/Bloomberg news <br> Yahoo Finance: S&P 500 index and 15 constituents
 | IJCAI<br>2015 |  | [Deep Learning for Event-Driven Stock Prediction](https://ijcai.org/proceedings/2015/329) |  | Event-driven Stock Prediction | Reuters/Bloomberg headlines + Yahoo Finance (S&P 500 index and 15 constituents) <br> Separate trading comparison: Lavrenko et al.'s eight U.S. stocks
 | EMNLP<br>2014 |  | [Using Structured Events to Predict Stock Price Movement: An Empirical Investigation](https://aclanthology.org/D14-1148/) |  | Stock Movement Prediction | Reuters/Bloomberg news + Yahoo Finance (S&P 500 index and 15 constituents) <br> Final test table: index, Google, Boeing, Wal-Mart
-# [Other Forecasting](#content)
+# [Other Forecasting](#recent-time-series-works-grouped-by-task)
 |   Venue    |    Code    | Paper   |   Model  |  Task  |    Data |
 | - | :-: | :-: | :-: | :-: | :-: |
 |   <img width=300/> |   |   | <img width=220/>  | Paper Nums:40+ | <img width=150/> |
@@ -1989,7 +1989,7 @@ To reduce repetition, some data are in abbreviated form. Some terms may not repr
 |  Risk  Prediction  | HeartFailure <br> KidneyDisease <br> Dementia |    LSAN    | [LSAN: Modeling Long-term Dependencies and Short-term Correlations with Hierarchical Attention for Risk Prediction](https://doi.org/10.1145/3340531.3411864) |  [Code](https://github.com/dmmlprojs/lsan)  <br>![Stars](https://img.shields.io/github/stars/dmmlprojs/lsan?color=critical&style=social) <br>![Forks](https://img.shields.io/github/forks/dmmlprojs/lsan?color=critical&style=social) | CIKM<br>2020 -->
 
 
-# [Conferences](#content)
+# [Conferences](#recent-time-series-works-grouped-by-task)
 
 ❗ It is highly recommended to utilize [dblp](https://dblp.uni-trier.de/) and [Aminer](https://www.aminer.cn/conf) (in Chinese) to search.
 
